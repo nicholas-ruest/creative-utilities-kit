@@ -1,0 +1,20 @@
+[package]
+name = "glyphtone"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Turn text into deterministic musical WAV postcards"
+license = "MIT"
+repository = "https://github.com/nicholas-ruest/glyphtone"
+readme = "README.md"
+keywords = ["audio", "music", "wav", "sonification", "cli"]
+categories = ["command-line-utilities", "multimedia::audio"]
+
+[lib]
+name = "glyphtone"
+path = "src/lib.rs"
+
+[[bin]]
+name = "glyphtone"
+path = "src/main.rs"
+

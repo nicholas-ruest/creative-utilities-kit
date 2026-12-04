@@ -1,0 +1,30 @@
+schema = 1
+
+[settings]
+min_contrast = 4.5
+min_delta_e = 0.08
+visions = ["normal", "protanopia", "deuteranopia", "tritanopia"]
+
+[colors]
+background = "#111827"
+text = "#f9fafb"
+muted = "#9ca3af"
+success = "#22c55e"
+warning = "#f9fafb"
+error = "#f472b6"
+
+[[contrast]]
+name = "primary text"
+foreground = "text"
+background = "background"
+
+[[contrast]]
+name = "muted text"
+foreground = "muted"
+background = "background"
+min = 4.5
+
+[[distinguish]]
+name = "status accents"
+colors = ["success", "warning", "error"]
+min = 0.08

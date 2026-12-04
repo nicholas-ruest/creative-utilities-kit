@@ -1,0 +1,11 @@
+1
+00:00:10,000 --> 00:00:12,000
+The picture starts here.
+
+2
+00:20:00,000 --> 00:20:03,000
+This cue reveals gradual clock drift.
+
+3
+00:40:00,000 --> 00:40:03,500
+The final anchor should land here.
