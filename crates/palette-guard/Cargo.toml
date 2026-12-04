@@ -1,0 +1,21 @@
+[package]
+name = "palette-guard"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Audit terminal and editor palettes for contrast and color-vision distinguishability"
+license = "MIT"
+repository = "https://github.com/nicholas-ruest/palette-guard"
+readme = "README.md"
+keywords = ["accessibility", "color", "terminal", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+clap = { version = "4.5.50", features = ["derive"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+toml = "0.9.8"
+
+[dev-dependencies]
+tempfile = "3.23.0"
+

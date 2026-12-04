@@ -1,0 +1,50 @@
+[
+  {
+    "name": "caption-fit",
+    "repository": "https://github.com/nicholas-ruest/caption-fit",
+    "revision": "8b1b9124624c6995bc47ee5fde55db4f4235732e",
+    "license": "MIT",
+    "description": "Retiming SRT subtitles from one or two known sync points",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "loop-stitch",
+    "repository": "https://github.com/nicholas-ruest/loop-stitch",
+    "revision": "6049e52bdec0406ff34d5e8af1d2b64a1a2f6fb0",
+    "license": "MIT",
+    "description": "Find and render low-click loop points in PCM WAV audio",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "glyphtone",
+    "repository": "https://github.com/nicholas-ruest/glyphtone",
+    "revision": "edc2a7bcf77da2aa895e99ec953825a357260c06",
+    "license": "MIT",
+    "description": "Turn text into deterministic musical WAV postcards",
+    "changes": "Original manual CLI parser exposed through run_args; kit dispatches arguments in-process, preserving -- handling. Domain library unchanged except module export. Release profile centralized."
+  },
+  {
+    "name": "foldmark",
+    "repository": "https://github.com/nicholas-ruest/foldmark",
+    "revision": "7bcc3f3cda7b67bbbbd6aec08e3ad9453bd29525",
+    "license": "MIT",
+    "description": "Plan saddle-stitch booklet signatures without wasting paper",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "palette-guard",
+    "repository": "https://github.com/nicholas-ruest/palette-guard",
+    "revision": "62e216ec706a6cb13379c4bba5c532ab93013a3c",
+    "license": "MIT",
+    "description": "Audit terminal and editor palettes for contrast and color-vision distinguishability",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "daytile",
+    "repository": "https://github.com/nicholas-ruest/daytile",
+    "revision": "76fe0ef6fbf7c30fa6cf84db537c2413cadc98b3",
+    "license": "MIT",
+    "description": "Render deterministic calendar heatmaps from dated JSONL values",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  }
+]
