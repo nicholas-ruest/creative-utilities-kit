@@ -1,0 +1,29 @@
+{
+  "kit": "creative-utilities-kit",
+  "components": [
+    {
+      "name": "caption-fit",
+      "version": "0.1.0"
+    },
+    {
+      "name": "loop-stitch",
+      "version": "0.1.0"
+    },
+    {
+      "name": "glyphtone",
+      "version": "0.1.0"
+    },
+    {
+      "name": "foldmark",
+      "version": "0.1.0"
+    },
+    {
+      "name": "palette-guard",
+      "version": "0.1.0"
+    },
+    {
+      "name": "daytile",
+      "version": "0.1.0"
+    }
+  ]
+}

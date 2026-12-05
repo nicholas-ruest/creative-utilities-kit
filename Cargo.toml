@@ -7,18 +7,23 @@ description = "Creative Utilities Kit: 6 tools in one Rust executable"
 license = "MIT"
 repository = "https://github.com/nicholas-ruest/creative-utilities-kit"
 
+readme = "README.md"
+keywords = ["cli", "toolkit", "rust"]
+categories = ["command-line-utilities"]
+exclude = ["npm/**", "dist/**", "target/**", ".github/**"]
+
 [workspace]
 resolver = "3"
 members = ["crates/*"]
 
 [dependencies]
 clap = "4.5"
-caption-fit = { path = "crates/caption-fit" }
-loop-stitch = { path = "crates/loop-stitch" }
-glyphtone = { path = "crates/glyphtone" }
-foldmark = { path = "crates/foldmark" }
-palette-guard = { path = "crates/palette-guard" }
-daytile = { path = "crates/daytile" }
+caption-fit = { path = "crates/caption-fit", version = "=0.1.0" }
+loop-stitch = { path = "crates/loop-stitch", version = "=0.1.0" }
+glyphtone = { path = "crates/glyphtone", version = "=0.1.0" }
+foldmark = { path = "crates/foldmark", version = "=0.1.0" }
+palette-guard = { path = "crates/palette-guard", version = "=0.1.0" }
+daytile = { path = "crates/daytile", version = "=0.1.0" }
 
 [dev-dependencies]
 hound = "3.5"
